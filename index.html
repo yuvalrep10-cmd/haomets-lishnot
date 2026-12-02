@@ -106,6 +106,9 @@ section{padding:80px 0}
 .now{font-family:'Frank Ruhl Libre',serif;font-size:72px;font-weight:900;color:var(--ink);line-height:1.05}
 .now small{font-size:34px}
 .price .btn{margin-top:18px;width:100%;font-size:18px;padding:15px 20px}
+.after{max-width:760px;margin:26px auto 0;background:#fff;border:1px dashed var(--gold);border-radius:20px;padding:22px}
+.after p{margin-bottom:12px;font-size:18px}
+.after b{color:var(--green);font-size:20px}
 .note{text-align:center;color:var(--muted);margin-top:20px;font-size:16px}
 
 /* steps */
@@ -169,7 +172,7 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
           <span class="chip">🕕 <b>18:00-22:00</b></span>
           <span class="chip">📍 <b>מרינה אשקלון</b></span>
         </div>
-        <a class="btn js-wa" data-ticket="" href="#">
+        <a class="btn" href="#prices">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
           שריינו את מקומכם עכשיו
         </a>
@@ -177,7 +180,7 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
       <div class="photo rv">
         <div class="ring"></div>
         <div class="frame"><img src="livnat.jpg" alt="לבנת חדד"></div>
-        <div class="badge">ל-30<br>הנרשמים<br>הראשונים<br>בלבד!</div>
+        <div class="badge">🎁 מתנה<br>מפתיעה<br>ל-30<br>הראשונים!</div>
       </div>
     </div>
   </div>
@@ -244,15 +247,20 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
       <div class="price rv">
         <h3>כרטיס יחיד</h3>
         <div class="old">159 ₪</div>
-        <div class="now">129 <small>₪</small></div>
-        <a class="btn js-wa" data-ticket="כרטיס יחיד" href="#">אני רוצה כרטיס יחיד</a>
+        <div class="now">139 <small>₪</small></div>
+        <a class="btn js-pay" data-ticket="יחיד" href="https://app.upay.co.il/API6/s.php?m=YnRNRVNDTEtEamxzRHc0UVBWZFh4dz09" target="_blank" rel="noopener">לתשלום · כרטיס יחיד</a>
       </div>
       <div class="price pop rv">
         <h3>כרטיס זוגי</h3>
         <div class="old">269 ₪</div>
-        <div class="now">219 <small>₪</small></div>
-        <a class="btn gold js-wa" data-ticket="כרטיס זוגי" href="#">אנחנו רוצים כרטיס זוגי</a>
+        <div class="now">229 <small>₪</small></div>
+        <a class="btn gold js-pay" data-ticket="זוגי" href="https://app.upay.co.il/API6/s.php?m=bDI3M1FGVGMrcHhiWERpaXdhK0x1Zz09" target="_blank" rel="noopener">לתשלום · כרטיס זוגי</a>
       </div>
+    </div>
+    <div class="after rv">
+      <p><b>🎁 מתנה מפתיעה ל-30 הנרשמים הראשונים</b></p>
+      <p>אחרי התשלום תקבלו קבלה. שלחו לי הודעה בוואטסאפ ואצרף אתכם לקבוצת המשתתפים, שם יהיו כל העדכונים.</p>
+      <a class="btn ghost js-wa" data-msg="היי לבנת, שילמתי על הסדנה &quot;האומץ לשנות&quot; ב-28.12, אשמח להצטרף לקבוצת המשתתפים 🙏" href="#">שילמתי? שלחו לי הודעה בוואטסאפ</a>
     </div>
     <p class="note rv">המחיר כולל קבלת פנים עם אוכל מפנק וקוקטיילים · מספר המקומות מוגבל</p>
   </div>
@@ -263,9 +271,9 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
     <span class="eyebrow rv">איך נרשמים</span>
     <h2 class="title rv">שלושה צעדים פשוטים</h2>
     <div class="steps">
-      <div class="step rv"><h3>לוחצים על הכפתור</h3><p>נפתח לכם וואטסאפ עם הודעה מוכנה.</p></div>
-      <div class="step rv"><h3>שולחים</h3><p>כותבים אם זה כרטיס יחיד או זוגי.</p></div>
-      <div class="step rv"><h3>מקבלים אישור</h3><p>לבנת חוזרת אליכם עם פרטי התשלום, והמקום שלכם שמור.</p></div>
+      <div class="step rv"><h3>בוחרים כרטיס ומשלמים</h3><p>יחיד או זוגי, תשלום מאובטח באשראי.</p></div>
+      <div class="step rv"><h3>מקבלים קבלה</h3><p>הקבלה מגיעה אליכם מיד אחרי התשלום.</p></div>
+      <div class="step rv"><h3>מצטרפים לקבוצה</h3><p>שולחים לי הודעה בוואטסאפ ואני מצרפת אתכם לקבוצת המשתתפים.</p></div>
     </div>
   </div>
 </section>
@@ -274,22 +282,22 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
   <div class="wrap">
     <h2 class="title rv">הגרסה הבאה שלך<br>מתחילה בהחלטה אחת</h2>
     <p class="lead rv" style="margin-bottom:28px">28.12 · מרינה אשקלון · ל-30 הנרשמים הראשונים במחיר השקה</p>
-    <a class="btn gold js-wa rv" data-ticket="" href="#">שריינו את מקומכם עכשיו</a>
+    <a class="btn gold rv" href="#prices">שריינו את מקומכם עכשיו</a>
   </div>
 </section>
 
 <footer>לבנת חדד · האומץ לשנות · שאלות? <a class="js-wa" data-ticket="" href="#">דברו איתי בוואטסאפ</a></footer>
 
-<div class="sticky" id="sticky"><a class="btn js-wa" data-ticket="" href="#">שריינו מקום · 28.12</a></div>
+<div class="sticky" id="sticky"><a class="btn" href="#prices">שריינו מקום · 28.12</a></div>
 
 <script>
 (function(){
   var PHONE='972509086234';
   function waLink(t){
-    var msg='היי לבנת, אני רוצה לשריין מקום לסדנה "האומץ לשנות" ב-28.12'+(t?(' - '+t):'')+' 🙏';
+    var msg='היי לבנת, יש לי שאלה על הסדנה "האומץ לשנות" ב-28.12'+(t?(' - '+t):'')+' 🙏';
     return 'https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);
   }
-  document.querySelectorAll('.js-wa').forEach(function(a){a.href=waLink(a.dataset.ticket);a.target='_blank';a.rel='noopener'});
+  document.querySelectorAll('.js-wa').forEach(function(a){a.href=a.dataset.msg?('https://wa.me/'+PHONE+'?text='+encodeURIComponent(a.dataset.msg)):waLink(a.dataset.ticket);a.target='_blank';a.rel='noopener'});
 
   // מונה כניסות ולחיצות (abacus, חינמי, בלי מידע אישי). צפייה: stats.html
   var CNT='https://abacus.jasoncameron.dev/hit/haomets-lishnot/';
@@ -313,7 +321,8 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
   function onScroll(){
     var h=document.documentElement, y=h.scrollTop;
     prog.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+'%';
-    sticky.classList.toggle('show', y>hero.offsetHeight*.7 && (h.scrollHeight-y-h.clientHeight)>260);
+    var pr=document.getElementById('prices').getBoundingClientRect(); var inPrices=pr.top<window.innerHeight&&pr.bottom>0;
+    sticky.classList.toggle('show', y>hero.offsetHeight*.7 && !inPrices && (h.scrollHeight-y-h.clientHeight)>260);
     var r=p.getBoundingClientRect(), vh=window.innerHeight;
     var f=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));
     var n=Math.round(f*words.length);
