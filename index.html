@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>האומץ לשנות - סדנה חווייתית עם לבנת חדד | 28.12 מרינה אשקלון</title>
+<meta name="description" content="סדנה חווייתית עם לבנת חדד. יום שני 28.12.2026, מרינה אשקלון, 18:00-22:00. מחיר השקה ל-30 הנרשמים הראשונים.">
+<meta property="og:title" content="האומץ לשנות - הדרך לגרסה הבאה שלך">
+<meta property="og:description" content="סדנה חווייתית עם לבנת חדד · 28.12 · מרינה אשקלון · מחיר השקה ל-30 הנרשמים הראשונים">
+<meta property="og:image" content="flyer.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FAF5EC; --cream2:#F3EADB; --green:#1F3A2B; --green2:#2C5240;
+  --gold:#C9A24B; --gold2:#E6C97A; --ink:#23211C; --muted:#6B6457;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Heebo',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:18px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.serif{font-family:'Frank Ruhl Libre',serif}
+
+/* progress */
+#progress{position:fixed;top:0;right:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:60}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:20px;padding:18px 34px;border-radius:999px;box-shadow:0 10px 30px -10px rgba(31,58,43,.6);transition:transform .25s ease, box-shadow .25s ease, background .25s}
+.btn:hover{transform:translateY(-2px);background:var(--green2);box-shadow:0 16px 36px -12px rgba(31,58,43,.7)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn svg{width:24px;height:24px;flex:none}
+.btn.gold{background:linear-gradient(135deg,var(--gold),#B48A35);color:#1d1a12}
+.btn.ghost{background:transparent;color:var(--green);border:2px solid var(--green);box-shadow:none}
+
+/* hero */
+.hero{position:relative;padding:28px 0 70px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-20% -10% auto auto;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,75,.22),transparent 65%);animation:float 12s ease-in-out infinite}
+.hero:after{content:"";position:absolute;bottom:-200px;left:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(31,58,43,.10),transparent 65%);animation:float 15s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translate(-30px,25px) scale(1.06)}}
+.bsd{text-align:left;font-size:14px;color:var(--muted)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;margin-top:10px}
+.name{font-family:'Frank Ruhl Libre',serif;font-size:46px;font-weight:700;color:var(--green);line-height:1}
+.kicker{display:flex;align-items:center;gap:14px;color:var(--green);font-size:20px;margin:10px 0 6px}
+.kicker:before,.kicker:after{content:"";height:1px;width:44px;background:var(--gold)}
+h1{font-family:'Frank Ruhl Libre',serif;font-weight:900;font-size:clamp(58px,9vw,104px);line-height:1;color:var(--green);letter-spacing:-1px}
+.swoosh{display:block;width:min(420px,90%);height:14px;margin:6px 0 14px}
+.swoosh path{stroke:var(--gold);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:500;stroke-dashoffset:500;animation:draw 1.6s .4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.sub{font-size:clamp(24px,3.2vw,32px);color:var(--ink);font-weight:400}
+.pain{margin:22px 0 8px;font-size:21px;color:#3a362e}
+.pain strong{display:block;margin-top:8px;font-size:23px;color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+.chip{background:#fff;border:1px solid rgba(201,162,75,.45);border-radius:999px;padding:8px 16px;font-size:16px;font-weight:500;display:flex;align-items:center;gap:8px}
+.chip b{color:var(--green)}
+.photo{position:relative}
+.photo .frame{border-radius:260px 260px 26px 26px;overflow:hidden;box-shadow:0 30px 60px -25px rgba(35,33,28,.45);border:6px solid #fff;aspect-ratio:395/600}
+.photo .frame img{width:100%;height:100%;object-fit:cover}
+.photo .ring{position:absolute;inset:-18px;border:1.5px solid var(--gold);border-radius:280px 280px 36px 36px;opacity:.6;animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.02);opacity:.3}}
+.badge{position:absolute;bottom:40px;right:-26px;width:138px;height:138px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--gold2),var(--gold) 60%,#A9822F);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:18px;line-height:1.15;color:#1d1a12;box-shadow:0 14px 30px -10px rgba(0,0,0,.35);transform:rotate(-10deg)}
+
+/* sections */
+section{padding:80px 0}
+.eyebrow{display:inline-block;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1d1a12;font-weight:700;padding:6px 22px;border-radius:6px;transform:skew(-6deg);font-size:20px}
+.title{font-family:'Frank Ruhl Libre',serif;font-size:clamp(34px,5vw,50px);color:var(--green);line-height:1.15;margin:16px 0 10px}
+.center{text-align:center}
+.lead{color:var(--muted);font-size:19px;max-width:640px;margin:0 auto}
+
+.dark{background:var(--green);color:#F4EEDF;position:relative;overflow:hidden}
+.dark .title{color:#fff}
+.dark .lead{color:#cfd8cf}
+.dark:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(230,201,122,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(230,201,122,.07) 1px,transparent 1px);background-size:46px 46px;mask-image:radial-gradient(circle at 50% 40%,#000,transparent 75%)}
+.dark .wrap{position:relative}
+
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:44px}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(230,201,122,.28);border-radius:20px;padding:26px 16px;text-align:center;transition:transform .3s ease, background .3s}
+.card:hover{transform:translateY(-6px);background:rgba(255,255,255,.1)}
+.card .ic{width:54px;height:54px;margin:0 auto 14px;color:var(--gold2)}
+.card h3{font-size:19px;font-weight:700;color:#fff;line-height:1.35}
+
+.story{max-width:780px;margin:0 auto;text-align:center}
+.story p{font-family:'Frank Ruhl Libre',serif;font-size:clamp(26px,3.6vw,38px);line-height:1.45;color:#b9b2a3}
+.story p span{transition:color .4s}
+.story p span.on{color:var(--green)}
+
+/* schedule */
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.tl{background:#fff;border-radius:20px;padding:28px 22px;border:1px solid rgba(201,162,75,.35);text-align:center}
+.tl .h{font-family:'Frank Ruhl Libre',serif;font-size:40px;font-weight:900;color:var(--gold)}
+.tl p{font-size:18px}
+.where{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+
+/* pricing */
+.light2{background:var(--cream2)}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:760px;margin:44px auto 0}
+.price{background:#fff;border-radius:24px;padding:34px 24px;text-align:center;border:1px solid rgba(201,162,75,.4);position:relative;transition:transform .3s, box-shadow .3s}
+.price:hover{transform:translateY(-5px);box-shadow:0 24px 48px -26px rgba(31,58,43,.5)}
+.price.pop{border:2px solid var(--gold)}
+.price.pop:before{content:"הכי משתלם";position:absolute;top:-14px;right:50%;transform:translateX(50%);background:var(--green);color:#fff;font-size:14px;font-weight:700;padding:4px 14px;border-radius:999px}
+.price h3{font-size:24px;color:var(--green)}
+.old{color:#B33A3A;text-decoration:line-through;font-size:20px;margin-top:6px}
+.now{font-family:'Frank Ruhl Libre',serif;font-size:72px;font-weight:900;color:var(--ink);line-height:1.05}
+.now small{font-size:34px}
+.price .btn{margin-top:18px;width:100%;font-size:18px;padding:15px 20px}
+.note{text-align:center;color:var(--muted);margin-top:20px;font-size:16px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px;counter-reset:s}
+.step{background:#fff;border-radius:20px;padding:26px 22px;border:1px solid rgba(201,162,75,.35);position:relative}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-18px;right:22px;width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.step h3{color:var(--green);font-size:20px;margin:6px 0}
+
+.final{text-align:center}
+.final .title{font-size:clamp(40px,6vw,64px)}
+footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
+
+/* sticky mobile cta */
+.sticky{position:fixed;bottom:14px;right:14px;left:14px;z-index:50;display:none;transform:translateY(130%);transition:transform .4s ease}
+.sticky.show{transform:none}
+.sticky .btn{width:100%}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease, transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.cards .rv:nth-child(2),.prices .rv:nth-child(2),.steps .rv:nth-child(2),.timeline .rv:nth-child(2){transition-delay:.1s}
+.cards .rv:nth-child(3),.steps .rv:nth-child(3),.timeline .rv:nth-child(3){transition-delay:.2s}
+.cards .rv:nth-child(4){transition-delay:.3s}
+.cards .rv:nth-child(5){transition-delay:.4s}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .photo{order:-1;max-width:220px;margin:10px auto 0}
+  .badge{width:108px;height:108px;font-size:15px;right:-14px;bottom:24px}
+  .hero-text{text-align:center}
+  .kicker,.facts{justify-content:center}
+  .swoosh{margin-inline:auto}
+  .cards{grid-template-columns:1fr 1fr}
+  .cards .card:last-child{grid-column:1/-1}
+  .timeline,.steps,.prices{grid-template-columns:1fr}
+  .hero .btn{width:100%}
+  .sticky{display:block}
+  section{padding:60px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="bsd">בס"ד</div>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <div class="name">לבנת חדד</div>
+        <div class="kicker">סדנה חווייתית</div>
+        <h1>האומץ לשנות</h1>
+        <svg class="swoosh" viewBox="0 0 420 14" preserveAspectRatio="none"><path d="M5 10 C 120 2, 300 2, 415 7"/></svg>
+        <div class="sub">הדרך לגרסה הבאה שלך</div>
+        <p class="pain">מרגישים שיש בכם הרבה יותר?<br>יודעים שאתם רוצים שינוי, אבל משהו עוצר אתכם?
+          <strong>הערב הזה בדיוק בשבילכם.</strong></p>
+        <div class="facts">
+          <span class="chip">📅 <b>יום שני 28.12.2026</b></span>
+          <span class="chip">🕕 <b>18:00-22:00</b></span>
+          <span class="chip">📍 <b>מרינה אשקלון</b></span>
+        </div>
+        <a class="btn js-wa" data-ticket="" href="#">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+          שריינו את מקומכם עכשיו
+        </a>
+      </div>
+      <div class="photo rv">
+        <div class="ring"></div>
+        <div class="frame"><img src="livnat.jpg" alt="לבנת חדד"></div>
+        <div class="badge">ל-30<br>הנרשמים<br>הראשונים<br>בלבד!</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="dark">
+  <div class="wrap center">
+    <span class="eyebrow rv">מה מחכה לכם?</span>
+    <h2 class="title rv">ערב אחד שפותח את הדרך לשינוי</h2>
+    <div class="cards">
+      <div class="card rv">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.5-9.3-9A5.3 5.3 0 0 1 12 6.6 5.3 5.3 0 0 1 21.3 12C19 16.5 12 21 12 21z"/></svg>
+        <h3>הסיפור שלי<br>ממורה שכירה<br>לאשת עסקים</h3>
+      </div>
+      <div class="card rv">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20v-3M8 20v-6M12 20v-9M16 20v-12M20 20V4M15 4h5v5"/></svg>
+        <h3>אנרגיה גבוהה<br>תמיד מנצחת</h3>
+      </div>
+      <div class="card rv">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+        <h3>הכוח של<br>קבלת החלטות</h3>
+      </div>
+      <div class="card rv">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/><path d="m14 10 6-6M17 4h3v3"/></svg>
+        <h3>איך עוברים<br>מפחד לפעולה</h3>
+      </div>
+      <div class="card rv">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M9 9l-2-2M15 9l2-2M9 15l-2 2M15 15l2 2"/></svg>
+        <h3>פריצת גבולות<br>ושחרור<br>אמונות מגבילות</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="story" id="story">
+      <p>כולנו מכירים את הרגע הזה. יודעים שהגיע הזמן לשנות, מרגישים שיש בנו הרבה יותר, ובכל זאת נשארים במקום. הערב הזה הוא הצעד הראשון: לעצור, להקשיב לעצמכם, ולצאת עם האומץ לעשות את זה.</p>
+    </div>
+  </div>
+</section>
+
+<section class="light2">
+  <div class="wrap center">
+    <span class="eyebrow rv">איך ייראה הערב</span>
+    <h2 class="title rv">יום שני, 28.12.2026 · מרינה אשקלון</h2>
+    <div class="timeline">
+      <div class="tl rv"><div class="h">18:00</div><p>קבלת פנים<br>עם אוכל מפנק וקוקטיילים</p></div>
+      <div class="tl rv"><div class="h">19:00</div><p>תחילת הסדנה</p></div>
+      <div class="tl rv"><div class="h">22:00</div><p>סיום<br>ויוצאים עם כוח לשינוי</p></div>
+    </div>
+    <div class="where rv">
+      <a class="btn ghost" id="cal" target="_blank" rel="noopener" href="#">🗓️ הוספה ליומן</a>
+      <a class="btn ghost" target="_blank" rel="noopener" href="https://waze.com/ul?q=%D7%9E%D7%A8%D7%99%D7%A0%D7%94%20%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F&navigate=yes">📍 ניווט בוויז</a>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap center">
+    <span class="eyebrow rv">מחיר השקה חגיגי!</span>
+    <h2 class="title rv">ל-30 הנרשמים הראשונים בלבד</h2>
+    <div class="prices">
+      <div class="price rv">
+        <h3>כרטיס יחיד</h3>
+        <div class="old">159 ₪</div>
+        <div class="now">129 <small>₪</small></div>
+        <a class="btn js-wa" data-ticket="כרטיס יחיד" href="#">אני רוצה כרטיס יחיד</a>
+      </div>
+      <div class="price pop rv">
+        <h3>כרטיס זוגי</h3>
+        <div class="old">269 ₪</div>
+        <div class="now">219 <small>₪</small></div>
+        <a class="btn gold js-wa" data-ticket="כרטיס זוגי" href="#">אנחנו רוצים כרטיס זוגי</a>
+      </div>
+    </div>
+    <p class="note rv">המחיר כולל קבלת פנים עם אוכל מפנק וקוקטיילים · מספר המקומות מוגבל</p>
+  </div>
+</section>
+
+<section class="light2">
+  <div class="wrap center">
+    <span class="eyebrow rv">איך נרשמים</span>
+    <h2 class="title rv">שלושה צעדים פשוטים</h2>
+    <div class="steps">
+      <div class="step rv"><h3>לוחצים על הכפתור</h3><p>נפתח לכם וואטסאפ עם הודעה מוכנה.</p></div>
+      <div class="step rv"><h3>שולחים</h3><p>כותבים אם זה כרטיס יחיד או זוגי.</p></div>
+      <div class="step rv"><h3>מקבלים אישור</h3><p>לבנת חוזרת אליכם עם פרטי התשלום, והמקום שלכם שמור.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark final">
+  <div class="wrap">
+    <h2 class="title rv">הגרסה הבאה שלך<br>מתחילה בהחלטה אחת</h2>
+    <p class="lead rv" style="margin-bottom:28px">28.12 · מרינה אשקלון · ל-30 הנרשמים הראשונים במחיר השקה</p>
+    <a class="btn gold js-wa rv" data-ticket="" href="#">שריינו את מקומכם עכשיו</a>
+  </div>
+</section>
+
+<footer>לבנת חדד · האומץ לשנות · שאלות? <a class="js-wa" data-ticket="" href="#">דברו איתי בוואטסאפ</a></footer>
+
+<div class="sticky" id="sticky"><a class="btn js-wa" data-ticket="" href="#">שריינו מקום · 28.12</a></div>
+
+<script>
+(function(){
+  var PHONE='972509086234';
+  function waLink(t){
+    var msg='היי לבנת, אני רוצה לשריין מקום לסדנה "האומץ לשנות" ב-28.12'+(t?(' - '+t):'')+' 🙏';
+    return 'https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);
+  }
+  document.querySelectorAll('.js-wa').forEach(function(a){a.href=waLink(a.dataset.ticket);a.target='_blank';a.rel='noopener'});
+  var cal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('האומץ לשנות - סדנה עם לבנת חדד')+'&dates=20261228T160000Z/20261228T200000Z&location='+encodeURIComponent('מרינה אשקלון')+'&details='+encodeURIComponent('קבלת פנים 18:00, תחילת הסדנה 19:00');
+  document.getElementById('cal').href=cal;
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+  var p=document.querySelector('#story p');
+  p.innerHTML=p.textContent.split(' ').map(function(w){return '<span>'+w+'</span>'}).join(' ');
+  var words=p.querySelectorAll('span');
+  var prog=document.getElementById('progress'), sticky=document.getElementById('sticky'), hero=document.querySelector('.hero');
+  function onScroll(){
+    var h=document.documentElement, y=h.scrollTop;
+    prog.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+'%';
+    sticky.classList.toggle('show', y>hero.offsetHeight*.7 && (h.scrollHeight-y-h.clientHeight)>260);
+    var r=p.getBoundingClientRect(), vh=window.innerHeight;
+    var f=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));
+    var n=Math.round(f*words.length);
+    words.forEach(function(w,i){w.classList.toggle('on',i<n)});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
