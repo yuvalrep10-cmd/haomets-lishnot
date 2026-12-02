@@ -290,6 +290,16 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
     return 'https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);
   }
   document.querySelectorAll('.js-wa').forEach(function(a){a.href=waLink(a.dataset.ticket);a.target='_blank';a.rel='noopener'});
+
+  // מונה כניסות ולחיצות (abacus, חינמי, בלי מידע אישי). צפייה: stats.html
+  var CNT='https://abacus.jasoncameron.dev/hit/haomets-lishnot/';
+  function hit(k){if(location.protocol==='file:')return;try{fetch(CNT+k,{keepalive:true,mode:'cors'}).catch(function(){})}catch(e){}}
+  hit('views');
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a'); if(!a)return;
+    if(a.classList.contains('js-wa'))hit('whatsapp');
+    else if(a.classList.contains('js-pay'))hit(a.dataset.ticket==='זוגי'?'pay-couple':'pay-single');
+  });
   var cal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('האומץ לשנות - סדנה עם לבנת חדד')+'&dates=20261228T160000Z/20261228T200000Z&location='+encodeURIComponent('מרינה אשקלון')+'&details='+encodeURIComponent('קבלת פנים 18:00, תחילת הסדנה 19:00');
   document.getElementById('cal').href=cal;
 
