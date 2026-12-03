@@ -126,7 +126,7 @@ section{padding:80px 0}
 .tony .big em{font-style:normal;color:var(--gold2)}
 .tony p{color:#cfd8cf;font-size:19px;max-width:640px;margin:0 auto}
 /* testimonials */
-.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
 .vid{background:#fff;border-radius:20px;overflow:hidden;border:1px solid rgba(201,162,75,.35);text-align:right}
 .vid video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#1F3A2B}
 .vid q{display:block;padding:16px 16px 18px;font-size:17px;line-height:1.5;color:var(--ink)}
@@ -134,7 +134,7 @@ section{padding:80px 0}
 .vid q b{color:var(--gold);font-family:'Frank Ruhl Libre',serif;font-size:30px;line-height:0;vertical-align:-10px;margin-left:4px}
 .beliefs{margin:30px auto 0;max-width:680px;background:var(--green);color:#fff;border-radius:18px;padding:18px 22px;font-size:19px}
 .beliefs b{color:var(--gold2)}
-@media (max-width:900px){.vids{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){.vids{grid-template-columns:1fr 1fr}.vids .vid:last-child:nth-child(odd){grid-column:1/-1;max-width:260px;margin:0 auto}}
 .final{text-align:center}
 .final .title{font-size:clamp(40px,6vw,64px)}
 footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
@@ -260,7 +260,6 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
       <div class="vid rv"><video src="t1.mp4" poster="t1.jpg" controls playsinline preload="none"></video><q><b>"</b>קניתי כרטיס לבד ובאתי, לצאת מאזור הנוחות שלי לגמרי. למדתי פה כל כך הרבה, ואני בטוחה שזה לא הכנס האחרון שלי</q></div>
       <div class="vid rv"><video src="t2.mp4" poster="t2.jpg" controls playsinline preload="none"></video><q><b>"</b>באתי בראש ממש פתוח, מאוד התחברתי למה שלבנת דיברה. אני יוצאת מפה מלאה</q></div>
       <div class="vid rv"><video src="t3.mp4" poster="t3.jpg" controls playsinline preload="none"></video><q><b>"</b>התחברתי לכל הסשן של אמונות מגבילות. יש הרבה אמונות מגבילות שאני רוצה להיפטר מהן. אין גבול ואין סוף</q></div>
-      <div class="vid rv"><video src="t4.mp4" poster="t4.jpg" controls playsinline preload="none"></video><q><b>"</b>באנו באמת בראש פתוח. הכי התחברנו לאמונות המגבילות ולמה שאמרת על הפוקוס</q></div>
     </div>
     <div class="beliefs rv">רוב המשתתפות סיפרו שהכי התחברו לחלק של <b>שחרור אמונות מגבילות</b>. הוא חוזר גם בערב הזה, לעומק.</div>
   </div>
