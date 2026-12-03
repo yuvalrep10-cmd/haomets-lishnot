@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>האומץ לשנות - סדנה חווייתית עם לבנת חדד | 28.12 מרינה אשקלון</title>
-<meta name="description" content="סדנה חווייתית עם לבנת חדד. יום שני 28.12.2026, מרינה אשקלון, 18:00-22:00. מחיר השקה ל-30 הנרשמים הראשונים.">
+<meta name="description" content="סדנה חווייתית עם לבנת חדד. יום שני 28.12.2026, מרינה אשקלון, 18:00-22:00. מחיר השקה ל-50 הנרשמים הראשונים, ומתנה מפתיעה ל-30 הראשונים.">
 <meta property="og:title" content="האומץ לשנות - הדרך לגרסה הבאה שלך">
-<meta property="og:description" content="סדנה חווייתית עם לבנת חדד · 28.12 · מרינה אשקלון · מחיר השקה ל-30 הנרשמים הראשונים">
+<meta property="og:description" content="סדנה חווייתית עם לבנת חדד · 28.12 · מרינה אשקלון · מחיר השקה ל-50 הנרשמים הראשונים">
 <meta property="og:image" content="flyer.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -117,6 +117,21 @@ section{padding:80px 0}
 .step:before{counter-increment:s;content:counter(s);position:absolute;top:-18px;right:22px;width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
 .step h3{color:var(--green);font-size:20px;margin:6px 0}
 
+/* tony */
+.tony{max-width:820px;margin:0 auto;text-align:center}
+.tony .big{font-family:'Frank Ruhl Libre',serif;font-size:clamp(28px,4vw,42px);color:#fff;line-height:1.35;margin:18px 0}
+.tony .big em{font-style:normal;color:var(--gold2)}
+.tony p{color:#cfd8cf;font-size:19px;max-width:640px;margin:0 auto}
+/* testimonials */
+.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.vid{background:#fff;border-radius:20px;overflow:hidden;border:1px solid rgba(201,162,75,.35);text-align:right}
+.vid video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#1F3A2B}
+.vid q{display:block;padding:16px 16px 18px;font-size:17px;line-height:1.5;color:var(--ink)}
+.vid q:before,.vid q:after{content:""}
+.vid q b{color:var(--gold);font-family:'Frank Ruhl Libre',serif;font-size:30px;line-height:0;vertical-align:-10px;margin-left:4px}
+.beliefs{margin:30px auto 0;max-width:680px;background:var(--green);color:#fff;border-radius:18px;padding:18px 22px;font-size:19px}
+.beliefs b{color:var(--gold2)}
+@media (max-width:900px){.vids{grid-template-columns:1fr 1fr}}
 .final{text-align:center}
 .final .title{font-size:clamp(40px,6vw,64px)}
 footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
@@ -223,6 +238,30 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
   </div>
 </section>
 
+
+<section class="dark">
+  <div class="wrap">
+    <div class="tony">
+      <span class="eyebrow rv">ישר מהכנס של טוני רובינס</span>
+      <div class="big rv">אני חוזרת עכשיו מכנס של <em>טוני רובינס</em> ומביאה אליכם את כל מה שלמדתי שם</div>
+      <p class="rv">השקעתי מאות אלפי שקלים בלמידה ובהתפתחות אישית. בערב הזה אתם מקבלים את התמצית, הכלים שבאמת עובדים, ב-139 ₪ בלבד.</p>
+    </div>
+  </div>
+</section>
+
+<section class="light2">
+  <div class="wrap center">
+    <span class="eyebrow rv">מה אמרו בכנס הקודם</span>
+    <h2 class="title rv">המשתתפות מספרות</h2>
+    <div class="vids">
+      <div class="vid rv"><video src="t1.mp4" poster="t1.jpg" controls playsinline preload="none"></video><q><b>"</b>קניתי כרטיס לבד ובאתי, לצאת מאזור הנוחות שלי לגמרי. למדתי פה כל כך הרבה, ואני בטוחה שזה לא הכנס האחרון שלי</q></div>
+      <div class="vid rv"><video src="t2.mp4" poster="t2.jpg" controls playsinline preload="none"></video><q><b>"</b>באתי בראש ממש פתוח, מאוד התחברתי למה שלבנת דיברה. אני יוצאת מפה מלאה</q></div>
+      <div class="vid rv"><video src="t3.mp4" poster="t3.jpg" controls playsinline preload="none"></video><q><b>"</b>התחברתי לכל הסשן של אמונות מגבילות. יש הרבה אמונות מגבילות שאני רוצה להיפטר מהן. אין גבול ואין סוף</q></div>
+      <div class="vid rv"><video src="t4.mp4" poster="t4.jpg" controls playsinline preload="none"></video><q><b>"</b>באנו באמת בראש פתוח. הכי התחברנו לאמונות המגבילות ולמה שאמרת על הפוקוס</q></div>
+    </div>
+    <div class="beliefs rv">רוב המשתתפות סיפרו שהכי התחברו לחלק של <b>שחרור אמונות מגבילות</b>. הוא חוזר גם בערב הזה, לעומק.</div>
+  </div>
+</section>
 <section class="light2">
   <div class="wrap center">
     <span class="eyebrow rv">איך ייראה הערב</span>
@@ -242,7 +281,7 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
 <section id="prices">
   <div class="wrap center">
     <span class="eyebrow rv">מחיר השקה חגיגי!</span>
-    <h2 class="title rv">ל-30 הנרשמים הראשונים בלבד</h2>
+    <h2 class="title rv">ל-50 הנרשמים הראשונים בלבד</h2>
     <div class="prices">
       <div class="price rv">
         <h3>כרטיס יחיד</h3>
@@ -281,7 +320,7 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
 <section class="dark final">
   <div class="wrap">
     <h2 class="title rv">הגרסה הבאה שלך<br>מתחילה בהחלטה אחת</h2>
-    <p class="lead rv" style="margin-bottom:28px">28.12 · מרינה אשקלון · ל-30 הנרשמים הראשונים במחיר השקה</p>
+    <p class="lead rv" style="margin-bottom:28px">28.12 · מרינה אשקלון · מחיר השקה ל-50 הנרשמים הראשונים</p>
     <a class="btn gold rv" href="#prices">שריינו את מקומכם עכשיו</a>
   </div>
 </section>
@@ -311,6 +350,7 @@ footer{text-align:center;padding:26px 0 110px;color:var(--muted);font-size:14px}
   var cal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('האומץ לשנות - סדנה עם לבנת חדד')+'&dates=20261228T160000Z/20261228T200000Z&location='+encodeURIComponent('מרינה אשקלון')+'&details='+encodeURIComponent('קבלת פנים 18:00, תחילת הסדנה 19:00');
   document.getElementById('cal').href=cal;
 
+  document.querySelectorAll('video').forEach(function(v){v.addEventListener('play',function(){document.querySelectorAll('video').forEach(function(o){if(o!==v)o.pause()})})});
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 
